@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub — Home | SDG 4: Quality Education</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-fade">
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a aria-label='StudyHub Home' class='brand' href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </span>
+        <span class="brand-text">Study<span>Hub</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a class='nav-link active' href="index.html">Home</a>
+        <a class='nav-link' href="notes.html">Notes</a>
+        <a class='nav-link' href="forum.html">Doubt Forum</a>
+        <a class='nav-link' href="quiz.html">Quiz</a>
+        <a class='nav-link' href="leaderboard.html">Leaderboard</a>
+        <a class='nav-link' href="about.html">About</a>
+        <a class='nav-link' href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="auth-slot" id="authSlot"></div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode" title="Toggle theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img
+          src="https://picsum.photos/seed/studyhub-campus/1600/900"
+          alt="Students collaborating in a modern university library"
+          loading="eager" onerror="this.hidden=true"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="sdg-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+          SDG 4: Quality Education
+        </span>
+        <h1>Learn Together.<br /><span class="gradient-text">Grow Together.</span></h1>
+        <p class="hero-tagline">
+          Browse sample study notes, post a question in the Doubt Forum and check what you know with a five-question quiz.
+        </p>
+        <div class="hero-cta">
+          <a class='btn btn-primary' href="notes.html">
+            Explore Notes
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+          <a class='btn btn-outline-light' href="quiz.html">Take a Quiz</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>6</strong>
+            <span>Sample Notes</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>5</strong>
+            <span>Sample Doubts</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>5</strong>
+            <span>Quiz Questions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What StudyHub Offers Preview -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Why StudyHub?</span>
+          <h2>What StudyHub Offers</h2>
+          <p>Built by students, for students — jump straight into the tools you need to collaborate and excel.</p>
+        </div>
+
+        <div class="features-grid">
+          <a class='feature-card feature-link' href="notes.html">
+            <div class="feature-icon icon-indigo" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3>Notes Sharing</h3>
+            <p>Search six example study guides by subject, topic or contributor.</p>
+            <span class="card-link-hint">Browse Notes &rarr;</span>
+          </a>
+
+          <a class='feature-card feature-link' href="forum.html">
+            <div class="feature-icon icon-teal" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3>Doubt Forum</h3>
+            <p>Try asking a question and add subject tags to help classmates find it.</p>
+            <span class="card-link-hint">Visit Forum &rarr;</span>
+          </a>
+
+          <a class='feature-card feature-link' href="quiz.html">
+            <div class="feature-icon icon-amber" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                <line x1="12" y1="17" x2="12.01" y2="17"/>
+              </svg>
+            </div>
+            <h3>Interactive Quizzes</h3>
+            <p>Reinforce concepts with bite-sized multiple-choice quizzes and instant answer feedback.</p>
+            <span class="card-link-hint">Start Quiz &rarr;</span>
+          </a>
+
+          <a class='feature-card feature-link' href="leaderboard.html">
+            <div class="feature-icon icon-violet" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                <path d="M4 22h16"/>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+              </svg>
+            </div>
+            <h3>Leaderboard</h3>
+            <p>See how an example leaderboard ranks five students by peer points.</p>
+            <span class="card-link-hint">View Rankings &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>StudyHub</strong>
+        <span>College SDG 4 Microproject — Quality Education for All</span>
+      </div>
+      <div class="social-links" aria-label="Social links">
+        <a href="https://github.com/Anush0707" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+      </div>
+      <p class="footer-credit">&copy; 2026 StudyHub Peer-Learning Portal. Built with HTML, CSS &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
